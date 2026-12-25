@@ -4,10 +4,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Our Love Story ❤️</title>
-
+    <title>Our Love Story ❤️ | N♡B</title>
     <link rel="stylesheet" href="style.css">
-
+    <link rel="preconnect" href="https://fonts.googleapis.com">
     <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 </head>
 
@@ -16,278 +15,174 @@
     <div class="hearts-container" id="hearts"></div>
 
     <header>
-        <a href="#" class="logo">N<span>♡</span>B</a>
-
+        <a href="#home" class="logo">N♡B</a>
         <nav>
             <a href="#home">Home</a>
             <a href="#story">Our Story</a>
-            <a href="#memories">Memories</a>
+            <a href="#gallery">Gallery</a>
             <a href="#letter">Love Letter</a>
         </nav>
+        <button id="musicBtn" class="music-btn">♫ Play Music</button>
     </header>
 
-    <!-- HOME -->
-    <section class="hero" id="home">
-        <div class="hero-content">
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <p class="small-title">A STORY WRITTEN BY TWO HEARTS</p>
+                <h1>Our Love Story</h1>
+                <h2>For My Dushta Suri 🌸💗🐍</h2>
+                <p class="hero-description">
+                    Every beautiful story has a beginning.
+                    Mine began when I met you.
+                </p>
+                <a href="#story" class="main-btn">Explore Our Story ♡</a>
+                <div class="scroll-text">SCROLL TO EXPLORE ↓</div>
+            </div>
+        </section>
 
-            <p class="small-title">A STORY WRITTEN IN THE STARS ✨</p>
+        <section id="story" class="section">
+            <p class="section-label">OUR JOURNEY</p>
+            <h2 class="section-title">How It All Began</h2>
 
-            <h1>Our Love Story</h1>
-            <h2>2025 - Forever ❤️</h2>
-
-            <p>
-                Every love story is beautiful,
-                but ours is my favourite.
-            </p>
-
-            <a href="#story" class="main-btn">
-                Explore Our Story ♡
-            </a>
-
-            <button class="music-btn" id="musicBtn">
-                ♫ Play Our Song
-            </button>
-
-        </div>
-    </section>
-
-    <!-- OUR STORY -->
-    <section class="section" id="story">
-
-        <div class="section-heading">
-            <p>HOW IT ALL BEGAN</p>
-            <h2>Our Beautiful Journey 💗</h2>
-        </div>
-
-        <div class="timeline">
-
-            <div class="timeline-item">
-                <div class="timeline-date">
-                    October 08, 2025
-                </div>
-
+            <div class="timeline">
                 <div class="timeline-card">
+                    <span>October 08, 2025</span>
                     <h3>The First Time I Saw You 🌸</h3>
-
                     <p>
                         I still remember the day I first saw you.
-                        I never knew that one simple moment
-                        would become the beginning of such a
-                        beautiful story in my life.
+                        From that day, you slowly became someone special to me.
                     </p>
-                </div>
-            </div>
-
-            <div class="timeline-item">
-                <div class="timeline-date">
-                    July 04, 2026
                 </div>
 
                 <div class="timeline-card">
+                    <span>July 04, 2026</span>
                     <h3>The Day I Told You ❤️</h3>
-
                     <p>
-                        After keeping my feelings in my heart,
-                        I finally told you that I loved you.
-                        It was one of the most meaningful
-                        moments of my life.
+                        After keeping my feelings inside,
+                        I finally found the courage to tell you
+                        that I love you.
                     </p>
-                </div>
-            </div>
-
-            <div class="timeline-item">
-                <div class="timeline-date">
-                    September 16, 2026
                 </div>
 
                 <div class="timeline-card">
-                    <h3>The Most Beautiful Answer 💕</h3>
-
+                    <span>September 16, 2026</span>
+                    <h3>The Most Beautiful Answer 💗</h3>
                     <p>
-                        The day you told me that you loved me too.
-                        That moment became one of my favourite
-                        memories, and my happiness was beyond words.
+                        The day you told me that you love me too.
+                        A moment that became one of my most beautiful memories.
                     </p>
                 </div>
             </div>
+        </section>
 
-        </div>
-    </section>
-
-    <!-- MEMORIES -->
-    <section class="section memories-section" id="memories">
-
-        <div class="section-heading">
-            <p>EVERY PICTURE HAS A STORY</p>
-            <h2>Our Precious Memories 📸</h2>
-            <span>30 little pieces of happiness ❤️</span>
-        </div>
-
-        <div class="gallery" id="gallery"></div>
-
-    </section>
-
-    <!-- LOVE LETTER -->
-    <section class="section letter-section" id="letter">
-
-        <div class="section-heading">
-            <p>A MESSAGE FROM MY HEART</p>
-            <h2>To My Dushta Suri 🌸💗🐍</h2>
-        </div>
-
-        <div class="letter-box">
-
-            <h2>My Dearest Binuthi, ❤️</h2>
-
-            <p>
-                I first saw you on October 08, 2025.
-                From that day, I started having feelings
-                for you. At first, it was a one-sided love,
-                but I never knew that one day our story
-                would become something so special.
+        <section id="gallery" class="section gallery-section">
+            <p class="section-label">OUR MEMORIES</p>
+            <h2 class="section-title">Beautiful Moments 📸</h2>
+            <p class="section-description">
+                Every picture holds a memory. Every memory means something.
             </p>
 
-            <p>
-                On July 04, 2026, I finally told you
-                that I loved you. And on September 16, 2026,
-                you told me that you loved me too.
-                That day became one of the happiest
-                days of my life.
-            </p>
+            <div class="gallery-grid" id="galleryGrid"></div>
+        </section>
 
-            <p>
-                You are one of the most beautiful people
-                I met in 2026. Thank you for coming into
-                my life, for being with me, and for giving
-                me so many wonderful memories.
-            </p>
+        <section id="letter" class="section letter-section">
+            <p class="section-label">A MESSAGE FROM MY HEART</p>
+            <h2 class="section-title">My Letter To You 💌</h2>
 
-            <p>
-                I know 2027 may bring new changes,
-                challenges, and unexpected moments.
-                But I hope we face everything together
-                with love, patience, trust, and understanding.
-            </p>
+            <div class="letter-card">
+                <h3>My Dearest Dushta Suri 🌸</h3>
 
-            <p>
-                I don't expect every day to be perfect.
-                I just hope we never stop choosing each other,
-                supporting each other, and growing together.
-            </p>
+                <p>
+                    I first saw you on October 08, 2025.
+                    From that day, I started having feelings for you.
+                    At first, it was a one-sided love, but you became
+                    someone very special in my life.
+                </p>
 
-            <p>
-                I love you so much, my Dushta Suri.
-                Thank you for being my favourite part
-                of this beautiful journey.
-            </p>
+                <p>
+                    On July 04, 2026, I finally told you how I felt.
+                    And on September 16, 2026, you gave me the most
+                    beautiful answer I could ever ask for.
+                </p>
 
-            <h3>With all my love,</h3>
-            <h2 class="signature">Your Nehan ❤️</h2>
+                <p>
+                    Thank you for being part of my life.
+                    Thank you for every smile, every memory,
+                    and every beautiful moment we have shared.
+                </p>
 
-        </div>
-    </section>
+                <p>
+                    You are one of the most beautiful people I met
+                    in 2026. I hope we continue writing our story
+                    together in 2027 and beyond.
+                </p>
 
-    <!-- REASONS -->
-    <section class="section reasons-section">
+                <p>
+                    No matter how much life changes,
+                    I hope we always find reasons to choose
+                    understanding, kindness, and each other.
+                </p>
 
-        <div class="section-heading">
-            <p>100 LITTLE REASONS</p>
-            <h2>Why You Are Special To Me 💗</h2>
-        </div>
-
-        <div class="reason-card">
-
-            <div class="reason-number">♡</div>
-
-            <p id="reason">
-                Your smile makes my day brighter.
-            </p>
-
-            <button onclick="nextReason()" class="main-btn">
-                Another Reason 💕
-            </button>
-
-        </div>
-    </section>
-
-    <!-- COUNTDOWN -->
-    <section class="section countdown-section">
-
-        <div class="section-heading">
-            <p>A NEW CHAPTER BEGINS</p>
-            <h2>Welcome 2027 🎆</h2>
-            <span>
-                Another year, another chapter of our story.
-            </span>
-        </div>
-
-        <div class="countdown">
-
-            <div class="time-box">
-                <h2 id="days">00</h2>
-                <p>Days</p>
+                <h3 class="signature">Your Nehan ❤️</h3>
             </div>
+        </section>
 
-            <div class="time-box">
-                <h2 id="hours">00</h2>
-                <p>Hours</p>
+        <section class="section reasons-section">
+            <p class="section-label">JUST FOR YOU</p>
+            <h2 class="section-title">20 Reasons Why You're Special 💗</h2>
+            <div class="reasons-grid" id="reasonsGrid"></div>
+        </section>
+
+        <section class="section countdown-section">
+            <p class="section-label">A NEW CHAPTER</p>
+            <h2 class="section-title">Our Journey Into 2027 ✨</h2>
+            <p class="section-description">
+                A new year, new memories, and another chapter of our story.
+            </p>
+
+            <div class="countdown" id="countdown">
+                <div class="time-box">
+                    <span id="days">00</span>
+                    <small>Days</small>
+                </div>
+                <div class="time-box">
+                    <span id="hours">00</span>
+                    <small>Hours</small>
+                </div>
+                <div class="time-box">
+                    <span id="minutes">00</span>
+                    <small>Minutes</small>
+                </div>
+                <div class="time-box">
+                    <span id="seconds">00</span>
+                    <small>Seconds</small>
+                </div>
             </div>
+        </section>
 
-            <div class="time-box">
-                <h2 id="minutes">00</h2>
-                <p>Minutes</p>
+        <section class="final-section">
+            <div class="final-content">
+                <h2>N♡B</h2>
+                <p>One story. Two hearts. Beautiful memories.</p>
+                <h3>Happy New Year 2027 ❤️</h3>
+                <p class="final-small">With love, Nehan</p>
             </div>
+        </section>
+    </main>
 
-            <div class="time-box">
-                <h2 id="seconds">00</h2>
-                <p>Seconds</p>
-            </div>
-
-        </div>
-
-        <h2 class="new-year-message">
-            Let's make more beautiful memories together. ❤️
-        </h2>
-
-    </section>
-
-    <!-- FINAL MESSAGE -->
-    <section class="final-section">
-
-        <h1>To More Years Together ❤️</h1>
-
-        <p>
-            You are my favourite chapter,
-            and I hope our story never ends.
-        </p>
-
-        <h2>N <span>♡</span> B</h2>
-
-        <p class="forever">
-            2025 - Forever 🌸
-        </p>
-
-    </section>
-
-    <!-- PHOTO LIGHTBOX -->
-    <div class="lightbox" id="lightbox">
-
-        <span class="close-btn" onclick="closePhoto()">×</span>
-
-        <img src="" id="largePhoto" alt="Our Memory">
-
-    </div>
-
-    <!-- MUSIC -->
     <audio id="music" loop>
         <source src="music/our-song.mp3" type="audio/mpeg">
     </audio>
 
+    <div class="lightbox" id="lightbox">
+        <button id="closeLightbox" class="close-lightbox">×</button>
+        <img id="lightboxImage" src="" alt="Our memory">
+    </div>
+
     <footer>
-        Made with ❤️ by Nehan for Binuthi
+        Made with love by Nehan ❤️ | N♡B
     </footer>
 
     <script src="script.js"></script>
-
 </body>
 </html>
